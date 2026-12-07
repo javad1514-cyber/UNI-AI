@@ -4,7 +4,7 @@ import android.os.Bundle
 import android.view.Gravity
 import android.view.View
 import android.widget.*
-import android.app.Activity
+import androidx.fragment.app.FragmentActivity
 import androidx.biometric.BiometricManager
 import androidx.biometric.BiometricPrompt
 import androidx.core.content.ContextCompat
@@ -16,7 +16,7 @@ import org.json.JSONObject
 import java.io.IOException
 import java.util.concurrent.TimeUnit
 
-class MainActivity : Activity() {
+class MainActivity : FragmentActivity() {
     private val client = OkHttpClient.Builder()
         .callTimeout(60, TimeUnit.SECONDS).build()
     private val messages = JSONArray()
